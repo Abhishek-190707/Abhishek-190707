@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Mathematics for M.L.<br>👯 I’m looking to collaborate on Kaggle Competitons.<br>🤝 I’m looking for help and Guidence from the Best's.<br>🌱 I’m currently learning Stats, probability, calculas and Linear algebra.<br>💬 Ask me about data science , space and anything.<br>
+🔭 I’m currently working on end-to-end Machine Learning & Risk Analytics projects (like Customer Churn & Student Performance modeling) with interactive Streamlit apps.<br>👯 I’m looking to collaborate on Data Science, Predictive Modeling, and Kaggle projects.<br>🤝 I’m looking for Data Science / Data Analytics internship opportunities and mentorship from industry practitioners.<br>🌱 I’m currently diving deeper into XGBoost, LightGBM, SHAP explainability, SQL (BigQuery/SQLite), and Cloud GenAI workflows.<br>💬 Ask me about Python, SQL, Machine Learning, Data Science, or Astrophysics.<br>
 
 
 ## 🚀 Featured Project
